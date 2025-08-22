@@ -1,0 +1,25 @@
+{
+    "name": "dancycodes/todopackage",
+    "description": "A todo package to add up functionalities",
+    "type": "package",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Dancycodes\\Todopackage\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Dancycodes\\Todopackage\\TodopackageServiceProvider"
+            ]
+        }
+    },
+    "authors": [
+        {
+            "name": "ana-kena"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}
